@@ -10,12 +10,18 @@ Adds a **host picker** to the built-in **Files** pane: a computer icon in its he
 ## Install
 
 ```sh
-pi-roam plugin install git:github.com/umarahzamy/pi-roam-files
+pi-roam plugin install https://github.com/umarahzamy/pi-roam-files
 ```
 
-## Development
+## Develop
+
+Use Node.js 26.15.1 or newer:
 
 ```sh
+npm install --ignore-scripts
 npm test
 npm run check
 ```
+
+See [AGENTS.md](AGENTS.md) for repository rules and [docs/files-host.md](docs/files-host.md) for the address, slot and
+interaction contract.
